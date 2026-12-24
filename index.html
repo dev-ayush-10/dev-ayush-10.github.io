@@ -3,221 +3,197 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ayush Singh · Senior Full-Stack Engineer</title>
-<meta name="description" content="Ayush Singh, Senior Software Engineer with nearly 5 years building Node.js, TypeScript and Angular products on AWS for fintech and telecom.">
-<meta property="og:title" content="Ayush Singh · Senior Full-Stack Engineer">
-<meta property="og:description" content="Node.js · TypeScript · Angular · Microservices · AWS">
+<title>Ayush Singh · Senior Software Engineer</title>
+<meta name="description" content="Ayush Singh, Senior Software Engineer with nearly 5 years building Node.js and TypeScript systems on AWS for fintech, telecom and cloud operations.">
+<meta property="og:title" content="Ayush Singh · Senior Software Engineer">
+<meta property="og:description" content="Node.js, TypeScript, microservices, AWS and agentic AI">
+<meta property="og:image" content="https://dev-ayush-10.github.io/ayush.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <style>
-  :root {
-    --bg: #f7f8fb; --surface: #ffffff; --text: #141a26; --muted: #5a6478;
-    --line: #e3e7ef; --accent: #1d4f9c; --accent-soft: #e8eef9;
-    --radius: 14px; --max: 960px;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0d1118; --surface: #151b26; --text: #e8ecf3; --muted: #9aa5b8;
-      --line: #263042; --accent: #7fa8f0; --accent-soft: #1b2638;
-    }
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
-    background: var(--bg); color: var(--text); line-height: 1.6; font-size: 16px;
-  }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#170d0c);--ink:light-dark(#21110f,#f6e9e6);--soft:light-dark(#6a5350,#c0a5a0);
+  --line:light-dark(#e6d9d6,#3d2723);--tint:light-dark(#f8eeec,#241513);--bar:light-dark(#d9c4bf,#5a3d38);
+  --hot:light-dark(#c8372d,#ff7d6b);--wine:#3c1a17;--wine2:#54271f;--on:#fff3f0;--onsoft:#e3c3bc;--coral:#ff8d7a}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Familjen Grotesk","Hanken Grotesk",system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px);font-weight:600;margin-bottom:clamp(24px,3vw,44px)}
+h3{font-size:clamp(23px,2.4vw,29px);font-weight:600}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:4px}
+.band{padding:clamp(56px,7vw,104px) max(5vw,18px)}
+.in{max-width:1160px;margin:auto}
+.soft{color:var(--soft)}
 
-  nav { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent);
-        backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
-  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
-  nav .brand { font-weight: 700; color: var(--text); }
-  nav ul { display: flex; gap: 22px; list-style: none; font-size: 15px; }
-  nav ul a { color: var(--muted); }
-  nav ul a:hover { color: var(--text); text-decoration: none; }
+.hero{background:var(--wine);color:var(--on);position:relative;overflow:hidden;padding-top:18px;padding-bottom:clamp(48px,6vw,88px)}
+.hero .in{position:relative}
+.pic{position:relative}.rings{position:absolute;left:50%;top:50%;width:1000px;height:1000px;transform:translate(-50%,-50%);pointer-events:none}
+.top>div:first-child,nav{position:relative;z-index:1}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px;font-weight:500;margin-bottom:clamp(36px,6vw,84px)}
+nav a{padding:10px 0;text-decoration:none;color:var(--onsoft)}
+nav a:hover{color:var(--on);text-decoration:underline;text-underline-offset:6px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,6vw,88px);align-items:center}
+h1{font-size:clamp(52px,9vw,112px);font-weight:700;letter-spacing:-.04em;line-height:.95}
+.role{font-size:clamp(20px,2.3vw,27px);line-height:1.3;margin:22px 0 14px;font-weight:500;max-width:25em}
+.lead{color:var(--onsoft);max-width:56ch}
+.face{position:relative;width:clamp(220px,28vw,330px);height:auto;aspect-ratio:1;border-radius:50%;display:block;object-fit:cover;box-shadow:0 0 0 8px var(--wine),0 0 0 11px var(--coral)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btns a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;border:1.5px solid #9a6a61;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.btns a:hover{border-color:var(--on)}
+.btns .go{background:var(--coral);border-color:var(--coral);color:#2b100d}
+.btns .go:hover{background:#ffa797}
 
-  header.hero { padding: 88px 0 64px; }
-  .eyebrow { color: var(--accent); font-weight: 600; font-size: 15px; letter-spacing: .02em; }
-  h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); line-height: 1.1; margin: 10px 0 14px; letter-spacing: -0.02em; }
-  .lead { font-size: 1.15rem; color: var(--muted); max-width: 640px; }
-  .stack { margin-top: 18px; color: var(--muted); font-size: 15px; }
-  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 10px;
-         font-weight: 600; font-size: 15px; border: 1px solid var(--line); background: var(--surface); color: var(--text); }
-  .btn:hover { text-decoration: none; border-color: var(--accent); }
-  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-  @media (prefers-color-scheme: dark) { .btn.primary { color: #0d1118; } }
-  .btn svg { width: 18px; height: 18px; fill: currentColor; }
+.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,4vw,56px) clamp(32px,6vw,88px)}
+.big{font-size:clamp(38px,5vw,60px);font-weight:700;color:var(--hot);letter-spacing:-.035em}
+.res p{margin:8px 0 16px;max-width:44ch}
+.row{display:grid;grid-template-columns:58px minmax(0,1fr);align-items:center;font-size:14px;color:var(--soft);margin-top:7px}
+.row i{display:block;height:16px;border-radius:3px;background:var(--bar)}
+.row:last-child i{background:var(--hot)}
 
-  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 72px; }
-  .stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
-  .stat b { display: block; font-size: 1.6rem; letter-spacing: -0.01em; }
-  .stat span { color: var(--muted); font-size: 14px; }
+.work{background:var(--tint)}
+.co{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;margin:-12px 0 clamp(28px,3vw,40px);font-size:18px}
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:14px clamp(28px,5vw,72px);padding:clamp(28px,3.4vw,44px) 0;border-top:1.5px solid var(--line)}
+.job .when{margin-top:8px;color:var(--soft);font-size:15px}
+.job .what{margin-top:12px;color:var(--soft);font-size:16px;max-width:38ch}
+ul{padding:0;list-style:none}
+.job li{padding-left:22px;position:relative;margin-bottom:11px;max-width:68ch}
+.job li::before{content:"";position:absolute;left:0;top:.66em;width:9px;height:3px;background:var(--hot)}
+.flow{margin-top:22px;display:grid;gap:10px}
+.flow div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.flow span{position:relative;background:var(--wine2);color:var(--on);border-radius:8px;padding:12px 14px;font-size:14.5px;line-height:1.3;font-weight:500;display:flex;align-items:center}
+.flow span:nth-child(2){background:#a93227}
+.flow span+span::before{content:"";position:absolute;left:-20px;top:50%;width:11px;height:11px;border:solid var(--hot);border-width:2.5px 2.5px 0 0;transform:translateY(-50%) rotate(45deg)}
 
-  section { padding: 0 0 72px; }
-  h2 { font-size: 1.5rem; margin-bottom: 22px; letter-spacing: -0.01em; }
-  h2::before { content: ""; display: inline-block; width: 22px; height: 3px; background: var(--accent);
-               vertical-align: middle; margin-right: 12px; border-radius: 2px; }
+dl{border-bottom:1.5px solid var(--line)}
+dl div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:2px clamp(28px,5vw,72px);padding:15px 0;border-top:1.5px solid var(--line)}
+dt{font-weight:600}dd{color:var(--soft)}
+.edu{margin-top:clamp(44px,5vw,72px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
 
-  .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-  .skill-group { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
-  .skill-group h3 { font-size: 14px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 10px; }
-  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
-  .tag { background: var(--accent-soft); color: var(--text); font-size: 14px; padding: 4px 10px; border-radius: 999px; }
+.end{background:var(--wine);color:var(--on)}
+.end h2{margin-bottom:14px}.end p{color:var(--onsoft)}
+footer{margin-top:clamp(48px,6vw,80px);font-size:15px;color:var(--onsoft)}
 
-  .company { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px; margin-bottom: 4px; }
-  .company h3 { font-size: 1.25rem; }
-  .muted { color: var(--muted); font-size: 15px; }
-  .roles { margin-bottom: 22px; }
-  .project { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; margin-bottom: 16px; }
-  .project-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
-  .project h4 { font-size: 1.08rem; }
-  .project p.desc { color: var(--muted); font-size: 15px; margin: 4px 0 12px; }
-  .project ul { padding-left: 20px; }
-  .project li { margin: 6px 0; }
-  .project li strong { color: var(--text); }
-
-  .edu { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 24px;
-         display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
-
-  .contact { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 36px; text-align: center; }
-  .contact p { color: var(--muted); margin: 6px 0 22px; }
-  .contact .cta { justify-content: center; margin-top: 0; }
-
-  footer { border-top: 1px solid var(--line); padding: 26px 0; color: var(--muted); font-size: 14px; text-align: center; }
-
-  @media (max-width: 720px) {
-    nav ul { display: none; }
-    header.hero { padding: 56px 0 44px; }
-    .stats { grid-template-columns: repeat(2, 1fr); }
-    .stats .stat:last-child { grid-column: 1 / -1; }
-    .skills { grid-template-columns: 1fr; }
-    .project { padding: 18px; }
-  }
+@media(max-width:760px){
+  .top{grid-template-columns:minmax(0,1fr)}
+  .pic{order:-1;width:190px;margin-left:11px}.face{width:190px}
+  nav{gap:0 20px;margin-bottom:30px}
+  .job,dl div{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:560px){
+  .res{grid-template-columns:minmax(0,1fr)}
+  .flow{gap:24px}.flow div{grid-template-columns:minmax(0,1fr);gap:20px}
+  .flow span+span::before{left:22px;top:-17px;transform:rotate(135deg)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<nav>
-  <div class="wrap">
-    <a class="brand" href="#top">Ayush Singh</a>
-    <ul>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
-<main class="wrap" id="top">
-  <header class="hero">
-    <div class="eyebrow">Senior Software Engineer · Full-Stack</div>
-    <h1>Hi, I'm Ayush Singh.</h1>
-    <p class="lead">I build and scale production systems for fintech and telecom products. I have nearly 5 years of experience, with deep backend expertise in Node.js and TypeScript and frontend work in Angular, running microservices on AWS.</p>
-    <p class="stack">Node.js · TypeScript · Angular · Microservices · PostgreSQL · Kafka · Redis · AWS · Docker</p>
-    <div class="cta">
-      <a class="btn primary" href="mailto:dev.ayush.singh10@gmail.com">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5z"/></svg>
-        Email me
-      </a>
-      <a class="btn" href="https://www.linkedin.com/in/ayush-singh7/" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-        LinkedIn
-      </a>
-      <a class="btn" href="https://github.com/dev-ayush-10" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .3"/></svg>
-        GitHub
-      </a>
-    </div>
-  </header>
-
-  <div class="stats">
-    <div class="stat"><b>~5 yrs</b><span>building production software</span></div>
-    <div class="stat"><b>~1M</b><span>users on a telecom app I helped scale</span></div>
-    <div class="stat"><b>−40%</b><span>S3 storage costs</span></div>
-  </div>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="skills">
-      <div class="skill-group"><h3>Languages</h3><div class="tags">
-        <span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">SQL</span></div></div>
-      <div class="skill-group"><h3>Frontend</h3><div class="tags">
-        <span class="tag">Angular</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Component-Based UI</span><span class="tag">REST API Integration</span></div></div>
-      <div class="skill-group"><h3>Backend</h3><div class="tags">
-        <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Koa</span><span class="tag">Hapi</span><span class="tag">REST APIs</span><span class="tag">gRPC</span><span class="tag">Webhooks</span><span class="tag">Microservices</span><span class="tag">Event-Driven Architecture</span></div></div>
-      <div class="skill-group"><h3>Databases &amp; Messaging</h3><div class="tags">
-        <span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Neo4j</span><span class="tag">Redis</span><span class="tag">Kafka</span></div></div>
-      <div class="skill-group"><h3>Cloud &amp; DevOps</h3><div class="tags">
-        <span class="tag">AWS (S3, Lambda, SNS, SES, Cognito)</span><span class="tag">Docker</span><span class="tag">GitLab CI/CD</span><span class="tag">Git</span></div></div>
-      <div class="skill-group"><h3>Testing &amp; Security</h3><div class="tags">
-        <span class="tag">Jest</span><span class="tag">Playwright</span><span class="tag">TDD</span><span class="tag">Audit Logging</span><span class="tag">Passkeys (WebAuthn)</span></div></div>
-    </div>
-  </section>
-
-  <section id="experience">
-    <h2>Experience</h2>
-    <div class="company">
-      <h3>Appinventiv</h3>
-      <span class="muted">Feb 2022 – Present</span>
-    </div>
-    <p class="muted roles">Senior Software Engineer (Apr 2026 – Present) · Software Engineer (Feb 2022 – Apr 2026)</p>
-
-    <div class="project">
-      <div class="project-head"><h4>Exchange – Alternative Trading System</h4><span class="muted">Oct 2024 – Present</span></div>
-      <p class="desc">Fractional real-estate trading platform covering the full asset lifecycle, from onboarding, valuation and AI-agent document extraction to listing assets for users to buy fractional ownership like stocks.</p>
-      <ul>
-        <li>Built <strong>idempotent payment webhooks</strong> in TypeScript/Node.js that credit and debit user wallet balances without duplicate transactions.</li>
-        <li>Migrated the primary datastore from Neo4j to PostgreSQL, cutting <strong>API response times to one-third</strong>.</li>
-        <li>Moved storage to private S3 buckets with presigned URLs and cut <strong>S3 costs by about 40%</strong>.</li>
-        <li>Implemented audit logs, session management and <strong>passkey (WebAuthn)</strong> login to meet compliance requirements.</li>
-        <li>Drove TDD with Jest (<strong>100% coverage</strong>) and Playwright end-to-end tests, reducing <strong>production bugs by 25%</strong>.</li>
-      </ul>
-    </div>
-
-    <div class="project">
-      <div class="project-head"><h4>UChat <a class="muted" href="https://play.google.com/store/apps/details?id=com.toki.mn" target="_blank" rel="noopener">· App ↗</a></h4><span class="muted">Jun 2023 – Oct 2024</span></div>
-      <p class="desc">Mobile app for a telecom provider in Central Asia, serving around 1 million users.</p>
-      <ul>
-        <li>Core contributor to splitting a Node.js monolith into <strong>6 gRPC microservices</strong> and moving on-premise infrastructure to AWS.</li>
-        <li>Implemented <strong>Kafka-based data sync</strong> between the legacy monolith and new services during migration.</li>
-        <li>Introduced Redis caching on the home screen API, cutting load time from <strong>15 seconds to about 1 second</strong>.</li>
-        <li>Built <strong>Angular</strong> admin dashboard screens for managing users, content and app configuration.</li>
-      </ul>
-    </div>
-
-    <div class="project">
-      <div class="project-head"><h4>Internal Project – Admin Panel</h4><span class="muted">Sep 2022 – Apr 2023</span></div>
-      <ul>
-        <li>Developed admin panel modules in <strong>Angular and TypeScript</strong>, backed by <strong>Node.js REST APIs</strong>.</li>
-        <li><strong>Containerized</strong> company frontend and backend projects with Docker Compose, so new developers could run the full stack with one command.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="education">
-    <h2>Education</h2>
-    <div class="edu">
-      <div><strong>B.Tech in Computer Science &amp; Engineering</strong><br><span class="muted">DIT University, Dehradun</span></div>
-      <span class="muted">2018 – 2022</span>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="contact">
-      <h2 style="margin-bottom:0">Let's talk</h2>
-      <p>Open to full-stack and backend roles. The fastest way to reach me is email.</p>
-      <div class="cta">
-        <a class="btn primary" href="mailto:dev.ayush.singh10@gmail.com">dev.ayush.singh10@gmail.com</a>
-        <a class="btn" href="https://www.linkedin.com/in/ayush-singh7/" target="_blank" rel="noopener">LinkedIn</a>
+<header class="band hero" id="top">
+  <div class="in">
+    <nav aria-label="Main"><a href="#results">Results</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+    <div class="top">
+      <div>
+        <h1>Ayush Singh</h1>
+        <p class="role">Senior software engineer working in Node.js, TypeScript and AWS, with Angular on the frontend.</p>
+        <p class="lead">Nearly 5 years building and scaling production systems for fintech, telecom and cloud operations. Most recently, data collectors and an agentic AI assistant on Amazon Bedrock.</p>
+        <div class="btns">
+          <a class="go" href="mailto:dev.ayush.singh10@gmail.com">Email me</a>
+          <a href="https://www.linkedin.com/in/ayush-singh7/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/dev-ayush-10" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="pic">
+        <svg class="rings" viewBox="0 0 1000 1000" aria-hidden="true"><circle cx="500" cy="500" r="490" fill="#43201b"/><circle cx="500" cy="500" r="380" fill="#4c251f"/><circle cx="500" cy="500" r="275" fill="#592d25"/></svg>
+        <img class="face" src="ayush.jpg" width="552" height="552" alt="Portrait of Ayush Singh in a dark suit and striped tie">
       </div>
     </div>
-  </section>
+  </div>
+</header>
+
+<main>
+<section class="band" id="results"><div class="in">
+  <h2>What my work changed</h2>
+  <div class="res">
+    <div><div class="big">15 s to about 1 s</div><p>Load time of a telecom app used by around 1 million people, after adding Redis caching to the home screen API.</p>
+      <div class="row">Before<i style="width:100%"></i></div><div class="row">After<i style="width:6.7%"></i></div></div>
+    <div><div class="big">Cut to one-third</div><p>API response times on a trading platform, after moving its main database from Neo4j to PostgreSQL.</p>
+      <div class="row">Before<i style="width:100%"></i></div><div class="row">After<i style="width:33.3%"></i></div></div>
+    <div><div class="big">About 40% less</div><p>S3 storage cost, after removing stale files. Public files also moved to private storage with presigned URLs.</p>
+      <div class="row">Before<i style="width:100%"></i></div><div class="row">After<i style="width:60%"></i></div></div>
+    <div><div class="big">25% fewer</div><p>Production bugs, with test-driven development in Jest (100% coverage) and Playwright end-to-end tests.</p>
+      <div class="row">Before<i style="width:100%"></i></div><div class="row">After<i style="width:75%"></i></div></div>
+  </div>
+</div></section>
+
+<section class="band work" id="work"><div class="in">
+  <h2>Work at Appinventiv</h2>
+  <div class="co"><span>Senior Software Engineer from Apr 2026, Software Engineer before that</span><span class="soft">Feb 2022 – Dec 2026</span></div>
+
+  <article class="job">
+    <div><h3>Cloud Operations Platform</h3><p class="when">Nov 2026 – Dec 2026</p><p class="what">Multi-tenant platform that tracks cost, security and compliance across companies' AWS accounts.</p></div>
+    <div><ul>
+      <li>Built <strong>scheduled data collectors</strong> in Node.js/TypeScript that use the AWS SDK to pull security and compliance data (Security Hub, GuardDuty, Inspector, IAM, AWS Config) from customer AWS accounts into PostgreSQL.</li>
+      <li>Developed an <strong>agentic AI assistant</strong> on Amazon Bedrock (Claude) that turns plain-text requirements into cloud architecture diagrams through tool calling.</li>
+      <li>Extended the agent to generate <strong>itemized cost estimates</strong> from the same requirements, broken down by AWS service and environment.</li>
+    </ul>
+    <div class="flow" aria-hidden="true">
+      <div><span>Customer AWS accounts</span><span>Scheduled collectors</span><span>Security and compliance data</span></div>
+      <div><span>Plain-text requirements</span><span>AI agent on Bedrock</span><span>Diagram and cost estimate</span></div>
+    </div></div>
+  </article>
+
+  <article class="job">
+    <div><h3>Exchange, an alternative trading system</h3><p class="when">Oct 2024 – Oct 2026</p><p class="what">Fractional real-estate trading platform, from asset onboarding and AI document extraction to buying shares.</p></div>
+    <ul>
+      <li>Built <strong>idempotent payment webhooks</strong> that credit and debit user wallet balances, preventing duplicate transactions.</li>
+      <li>Migrated the primary datastore from <strong>Neo4j to PostgreSQL</strong>, with data migration across environments.</li>
+      <li>Implemented audit logs, session management and <strong>passkey (WebAuthn) login</strong> to meet compliance requirements.</li>
+      <li>Drove test-driven development with Jest and Playwright.</li>
+    </ul>
+  </article>
+
+  <article class="job">
+    <div><h3>UChat</h3><p class="when">Jun 2023 – Oct 2024</p><p class="what">Mobile app for a telecom provider in Central Asia, serving around 1 million users. <a href="https://play.google.com/store/apps/details?id=com.toki.mn" target="_blank" rel="noopener">See it on Google Play</a></p></div>
+    <ul>
+      <li>Core contributor to splitting a Node.js monolith into <strong>6 microservices</strong> communicating over gRPC, and to moving on-premise infrastructure to AWS.</li>
+      <li>Implemented <strong>Kafka-based data sync</strong> between the legacy monolith and the new services, keeping data consistent during migration.</li>
+      <li>Built <strong>Angular</strong> admin dashboard screens for managing users, content and app configuration.</li>
+    </ul>
+  </article>
+
+  <article class="job">
+    <div><h3>Internal admin panel</h3><p class="when">Sep 2022 – Apr 2023</p></div>
+    <ul>
+      <li>Developed admin panel modules in <strong>Angular and TypeScript</strong>, backed by Node.js REST APIs.</li>
+      <li>Containerized company frontend and backend projects in one <strong>Docker Compose</strong> setup.</li>
+    </ul>
+  </article>
+</div></section>
+
+<section class="band" id="skills"><div class="in">
+  <h2>Skills</h2>
+  <dl>
+    <div><dt>Languages</dt><dd>JavaScript, TypeScript, SQL</dd></div>
+    <div><dt>Backend</dt><dd>Node.js, Express, Koa, Hapi, REST APIs, gRPC, webhooks, microservices, event-driven architecture</dd></div>
+    <div><dt>Frontend</dt><dd>Angular, HTML, CSS, component-based UI</dd></div>
+    <div><dt>Databases and messaging</dt><dd>PostgreSQL, MongoDB, Neo4j, Redis, Kafka</dd></div>
+    <div><dt>Cloud and DevOps</dt><dd>AWS (S3, Lambda, SNS, SES, Cognito, Bedrock), Docker, GitLab CI/CD, Git</dd></div>
+    <div><dt>AI</dt><dd>Agentic AI, AI agents for document extraction, Cursor, Claude Code</dd></div>
+    <div><dt>Testing and security</dt><dd>Jest, Playwright, test-driven development, audit logging, passkeys (WebAuthn)</dd></div>
+  </dl>
+  <div class="edu"><div><h3>B.Tech in Computer Science &amp; Engineering</h3><p class="soft">DIT University, Dehradun</p></div><p class="soft">2018 – 2022</p></div>
+</div></section>
 </main>
 
-<footer>© 2026 Ayush Singh · Delhi, India</footer>
-
+<section class="band end" id="contact"><div class="in">
+  <h2>Let's talk</h2>
+  <p>I'm open to backend and full-stack roles. Email is the fastest way to reach me.</p>
+  <div class="btns"><a class="go" href="mailto:dev.ayush.singh10@gmail.com">dev.ayush.singh10@gmail.com</a><a href="https://www.linkedin.com/in/ayush-singh7/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/dev-ayush-10" target="_blank" rel="noopener">GitHub</a></div>
+  <footer>© 2026 Ayush Singh, Delhi, India</footer>
+</div></section>
 </body>
 </html>
